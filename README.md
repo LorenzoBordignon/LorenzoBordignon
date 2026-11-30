@@ -4,7 +4,7 @@ Me chamo Lorenzo e sou desenvolvedor web pleno, gosto de aprender e explorar nov
 
 ## Formações
 
-- Ensino Médio Técnico - Tecpuc (PUC-PR) e Sesi (SENAI)
+- Ensino Médio Técnico em Informática e Análise e Desenvolvimento de Sistemas - Tecpuc (PUC-PR) e Sesi (SENAI)
 - Administração - UFPR (Em andamento)
 
 
