@@ -11,4 +11,8 @@ Me chamo Lorenzo e sou desenvolvedor web pleno, gosto de aprender e explorar nov
 
 ## Stack
 
-[![My Skills](https://skillicons.dev/icons?i=figma,html,css,js,ts,react,next)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=figma,html,css,js,ts,react,next,git,mysql)](https://skillicons.dev)
+
+## Currently Learning
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,docker)](https://skillicons.dev)
